@@ -6,13 +6,20 @@ Hoje construo uma API que centraliza os **processos de importação de painéis 
 
 [![FOLLOW](https://custom-icon-badges.demolab.com/github/followers/FerAgoo?color=000000&label=FOLLOW&logo=github&logoColor=white&style=for-the-badge&labelColor=000000)](https://github.com/FerAgoo?tab=followers)
 [![STARS](https://custom-icon-badges.demolab.com/github/stars/FerAgoo?color=000000&label=STARS&logo=star&logoColor=white&style=for-the-badge&labelColor=000000)](https://github.com/FerAgoo?tab=repositories&sort=stargazers)
+
 #### Projetos em destaque
 
-<p>
-  <a href="https://github.com/FerAgoo/API-REST-IMPORTACOES"><img height="140" src="https://github-readme-stats.vercel.app/api/pin/?username=FerAgoo&repo=API-REST-IMPORTACOES&bg_color=000000&title_color=ffffff&text_color=dedede&icon_color=ffffff&hide_border=true&border_radius=5&description_lines_count=2" alt="API-REST-IMPORTACOES" /></a>
-  <a href="https://github.com/FerAgoo/SistemaTransito"><img height="140" src="https://github-readme-stats.vercel.app/api/pin/?username=FerAgoo&repo=SistemaTransito&bg_color=000000&title_color=ffffff&text_color=dedede&icon_color=ffffff&hide_border=true&border_radius=5&description_lines_count=2" alt="SistemaTransito" /></a>
-  <a href="https://github.com/FerAgoo/Recursividade"><img height="140" src="https://github-readme-stats.vercel.app/api/pin/?username=FerAgoo&repo=Recursividade&bg_color=000000&title_color=ffffff&text_color=dedede&icon_color=ffffff&hide_border=true&border_radius=5&description_lines_count=2" alt="Recursividade" /></a>
-</p>
+**[API-REST-IMPORTACOES](https://github.com/FerAgoo/API-REST-IMPORTACOES)**<br>
+API REST que centraliza processos de importação de painéis de LED: fabricantes, produtos, proforma invoices, notas fiscais e a configuração técnica de cada lote. Filtros dinâmicos, paginação e documentação com Swagger.<br>
+![Java 17](https://img.shields.io/badge/Java_17-1a1a1a?style=flat-square) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-1a1a1a?style=flat-square) ![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-1a1a1a?style=flat-square) ![MySQL](https://img.shields.io/badge/MySQL-1a1a1a?style=flat-square) ![Swagger](https://img.shields.io/badge/Swagger-1a1a1a?style=flat-square)
+
+**[SistemaTransito](https://github.com/FerAgoo/SistemaTransito)**<br>
+Sistema de cadastro de estatísticas sobre acidentes de trânsito.<br>
+![Java](https://img.shields.io/badge/Java-1a1a1a?style=flat-square)
+
+**[Recursividade](https://github.com/FerAgoo/Recursividade)**<br>
+Exercícios para fixação de funções recursivas.<br>
+![Java](https://img.shields.io/badge/Java-1a1a1a?style=flat-square)
 
 #### Tecnologias e ferramentas
 
