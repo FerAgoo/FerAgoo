@@ -9,28 +9,11 @@ Hoje construo uma API que centraliza os **processos de importação de painéis 
 
 #### Projetos em destaque
 
-<table>
-<tr>
-<td width="33%" valign="top">
-<h4><a href="https://github.com/FerAgoo/API-REST-IMPORTACOES">API-REST-IMPORTACOES</a></h4>
-API REST para importações de painéis de LED, com rastreio técnico de cada lote: fabricantes, produtos, invoices e notas fiscais.
-<br><br>
-<code>Java 17</code> <code>Spring Boot</code> <code>JPA</code> <code>MySQL</code>
-</td>
-<td width="33%" valign="top">
-<h4><a href="https://github.com/FerAgoo/SistemaTransito">SistemaTransito</a></h4>
-Sistema de cadastro de estatísticas sobre acidentes de trânsito.
-<br><br>
-<code>Java</code>
-</td>
-<td width="33%" valign="top">
-<h4><a href="https://github.com/FerAgoo/Recursividade">Recursividade</a></h4>
-Exercícios para fixação de funções recursivas.
-<br><br>
-<code>Java</code>
-</td>
-</tr>
-</table>
+<p>
+  <a href="https://github.com/FerAgoo/API-REST-IMPORTACOES"><img height="140" src="https://github-stats-extended.vercel.app/api/pin/?username=FerAgoo&repo=API-REST-IMPORTACOES&bg_color=000000&title_color=ffffff&text_color=dedede&icon_color=ffffff&hide_border=true&border_radius=5&description_lines_count=2" alt="API-REST-IMPORTACOES" /></a>
+  <a href="https://github.com/FerAgoo/SistemaTransito"><img height="140" src="https://github-stats-extended.vercel.app/api/pin/?username=FerAgoo&repo=SistemaTransito&bg_color=000000&title_color=ffffff&text_color=dedede&icon_color=ffffff&hide_border=true&border_radius=5&description_lines_count=2" alt="SistemaTransito" /></a>
+  <a href="https://github.com/FerAgoo/Recursividade"><img height="140" src="https://github-stats-extended.vercel.app/api/pin/?username=FerAgoo&repo=Recursividade&bg_color=000000&title_color=ffffff&text_color=dedede&icon_color=ffffff&hide_border=true&border_radius=5&description_lines_count=2" alt="Recursividade" /></a>
+</p>
 
 #### Tecnologias e ferramentas
 
