@@ -9,17 +9,28 @@ Hoje construo uma API que centraliza os **processos de importação de painéis 
 
 #### Projetos em destaque
 
-**[API-REST-IMPORTACOES](https://github.com/FerAgoo/API-REST-IMPORTACOES)**<br>
-API REST que centraliza processos de importação de painéis de LED: fabricantes, produtos, proforma invoices, notas fiscais e a configuração técnica de cada lote. Filtros dinâmicos, paginação e documentação com Swagger.<br>
-![Java 17](https://img.shields.io/badge/Java_17-1a1a1a?style=flat-square) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-1a1a1a?style=flat-square) ![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-1a1a1a?style=flat-square) ![MySQL](https://img.shields.io/badge/MySQL-1a1a1a?style=flat-square) ![Swagger](https://img.shields.io/badge/Swagger-1a1a1a?style=flat-square)
-
-**[SistemaTransito](https://github.com/FerAgoo/SistemaTransito)**<br>
-Sistema de cadastro de estatísticas sobre acidentes de trânsito.<br>
-![Java](https://img.shields.io/badge/Java-1a1a1a?style=flat-square)
-
-**[Recursividade](https://github.com/FerAgoo/Recursividade)**<br>
-Exercícios para fixação de funções recursivas.<br>
-![Java](https://img.shields.io/badge/Java-1a1a1a?style=flat-square)
+<table>
+<tr>
+<td width="33%" valign="top">
+<h4><a href="https://github.com/FerAgoo/API-REST-IMPORTACOES">API-REST-IMPORTACOES</a></h4>
+API REST para importações de painéis de LED, com rastreio técnico de cada lote: fabricantes, produtos, invoices e notas fiscais.
+<br><br>
+<code>Java 17</code> <code>Spring Boot</code> <code>JPA</code> <code>MySQL</code>
+</td>
+<td width="33%" valign="top">
+<h4><a href="https://github.com/FerAgoo/SistemaTransito">SistemaTransito</a></h4>
+Sistema de cadastro de estatísticas sobre acidentes de trânsito.
+<br><br>
+<code>Java</code>
+</td>
+<td width="33%" valign="top">
+<h4><a href="https://github.com/FerAgoo/Recursividade">Recursividade</a></h4>
+Exercícios para fixação de funções recursivas.
+<br><br>
+<code>Java</code>
+</td>
+</tr>
+</table>
 
 #### Tecnologias e ferramentas
 
